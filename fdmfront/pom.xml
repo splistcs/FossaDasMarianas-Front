@@ -6,7 +6,7 @@
 
   <groupId>FDM</groupId>
   <artifactId>fdmfront</artifactId>
-  <version>0.1.0</version>
+  <version>1.0.0</version>
   <packaging>war</packaging>
   <name>fdmfront</name>
   <description>Front-end JSF/PrimeFaces da loja Fossa das Marianas</description>
