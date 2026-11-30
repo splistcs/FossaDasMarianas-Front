@@ -18,7 +18,7 @@
             <p:commandButton value="Atualizar" icon="pi pi-refresh" action="#{pedidoCtrl.carregar}"
                              process="@this" update="tabela" styleClass="ui-button-secondary"/>
 
-            <p:dataTable id="tabela" value="#{pedidoCtrl.pedidos}" var="pedido" styleClass="fdm-filtros"
+            <p:dataTable id="tabela" value="#{pedidoCtrl.pedidos}" rowKey="#{pedido.id}" var="pedido" styleClass="fdm-filtros"
                          emptyMessage="Você ainda não tem pedidos." paginator="true" rows="10">
                 <p:column style="width: 3rem">
                     <p:rowToggler/>
