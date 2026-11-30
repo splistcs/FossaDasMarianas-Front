@@ -1,4 +1,4 @@
-<ui:composition template="/templates/layout.xhtml"
+<ui:composition template="/templates/Layout.xhtml"
                 xmlns="http://www.w3.org/1999/xhtml"
                 xmlns:h="jakarta.faces.html"
                 xmlns:f="jakarta.faces.core"
@@ -18,7 +18,7 @@
             <p:commandButton value="Atualizar" icon="pi pi-refresh" action="#{pedidoCtrl.carregar}"
                              process="@this" update="tabela" styleClass="ui-button-secondary"/>
 
-            <p:dataTable id="tabela" value="#{pedidoCtrl.pedidos}" var="pedido" styleClass="fdm-filtros"
+            <p:dataTable id="tabela" value="#{pedidoCtrl.pedidos}" rowKey="#{pedido.id}" var="pedido" styleClass="fdm-filtros"
                          emptyMessage="Você ainda não tem pedidos." paginator="true" rows="10">
                 <p:column style="width: 3rem">
                     <p:rowToggler/>
